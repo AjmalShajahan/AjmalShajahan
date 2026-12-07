@@ -72,6 +72,7 @@ jobs:
           plugin_wakatime_limit: 10
           plugin_wakatime_url: https://wakatime.com
           plugin_wakatime_user: .user.login
+          plugin_wakatime_languages_ignored: ${{ vars.PLUGIN_WAKATIME_LANGUAGES_IGNORED }}
 
           # Reactions
           plugin_reactions: yes
